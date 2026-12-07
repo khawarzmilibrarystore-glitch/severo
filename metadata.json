@@ -1,0 +1,8 @@
+{
+  "name": "Remix AL-KHWARIZMI POS — نظام الخوارزمي للكاشير",
+  "description": "نظام متكامل لنقاط البيع وإدارة المكتبات والأدوات المكتبية — Al-Khwarizmi Retail POS, Barcode Checkout \u0026 Inventory Management System",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

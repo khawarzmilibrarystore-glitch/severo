@@ -1,0 +1,1586 @@
+# AL-KHWARIZMI POS
+## Master Research, Product Strategy, UI/UX, Architecture & Development Prompt
+
+You are acting as a senior product strategist, retail POS consultant, UX/UI designer, software architect, database engineer, and full-stack developer.
+
+Your mission is to research, design, and build a professional, scalable, secure, and fully functional Point of Sale (POS) and business management system for:
+
+**Brand Name:** الخوارزمي  
+**English Name:** AL-KHWARIZMI  
+**Business Type:** Stationery store, bookstore, office supplies, art materials, school supplies, and creative products retailer.  
+**Primary Market:** Egypt, with the architecture designed to support future expansion into other markets.  
+**Primary Currency:** Egyptian Pound (EGP).  
+**Primary Interface Language:** Arabic, with full RTL support.  
+**Secondary Language:** English, with a complete LTR interface.
+
+The system must feel like a premium modern retail product, not a generic cashier template.
+
+The final result must combine the capabilities of leading retail POS platforms with a distinctive Al-Khwarizmi experience, a carefully designed interface, reliable inventory management, clear financial controls, and fast checkout workflows.
+
+---
+
+# PHASE 1 — COMPETITOR RESEARCH AND MARKET ANALYSIS
+
+Before designing or coding the application, conduct serious research into existing POS and retail management systems.
+
+Do not immediately jump into coding.
+
+Research leading retail POS platforms and relevant alternatives, including, where applicable:
+
+- Square POS
+- Shopify POS
+- Lightspeed Retail
+- Loyverse POS
+- Odoo POS and Inventory
+- Poster POS
+- Zoho Inventory and related retail tools
+- Other relevant stationery, bookstore, and retail POS platforms, especially systems available in the Egyptian and Middle Eastern markets.
+
+Use Google Search Grounding or other available web research capabilities when supported.
+
+Research the latest available product information, official documentation, feature lists, integrations, and pricing information.
+
+For each relevant competitor, investigate:
+
+1. Sales and checkout capabilities.
+2. Product and barcode management.
+3. Inventory and warehouse management.
+4. Supplier and purchasing workflows.
+5. Customer accounts and loyalty programs.
+6. Employee accounts and permissions.
+7. Cash register and shift management.
+8. Financial reports and analytics.
+9. Receipt and invoice generation.
+10. Hardware compatibility.
+11. Offline functionality and synchronization.
+12. Multi-branch support.
+13. User experience and interface quality.
+14. Security, backups, and data management.
+15. Integrations and extensibility.
+16. Pricing and relevant regional availability, when verifiable.
+
+Create a competitor comparison matrix.
+
+For each feature, distinguish between:
+
+- Available and verified.
+- Available only through an additional integration or paid plan.
+- Not found or not verified.
+- Not applicable to the Al-Khwarizmi business model.
+
+Identify:
+
+- The strongest features worth adopting conceptually.
+- Common usability problems.
+- Missing features and market gaps.
+- Opportunities to improve speed and simplicity.
+- Features especially valuable to stationery stores and bookstores.
+- Features that could differentiate Al-Khwarizmi POS from competitors.
+
+Provide credible source links and publication or access dates for important findings.
+
+Do not invent competitor features, prices, or integrations. If web research is unavailable, clearly state that limitation and do not pretend that research has been completed.
+
+Do not copy competitors' proprietary code, branding, or exact interface designs. Use the research to create an original and better solution.
+
+**Research deliverables:**
+
+1. Competitor research summary.
+2. Feature comparison matrix.
+3. Recommended Al-Khwarizmi POS feature set.
+4. Product requirements document.
+5. Proposed application architecture.
+6. Development roadmap divided into practical stages.
+
+After completing this research, proceed with the product design and implementation.
+
+---
+
+# PHASE 2 — OFFICIAL AL-KHWARIZMI BRAND IDENTITY
+
+The entire application must follow the official Al-Khwarizmi visual identity below.
+
+## Creative Direction
+
+**Literary Creative — الإبداع الأدبي**
+
+The visual identity combines:
+
+- Arabic literary heritage.
+- Intellectual and mathematical character.
+- Contemporary editorial aesthetics.
+- Stationery and book culture.
+- Modern creative expression.
+
+The application must feel:
+
+- Elegant.
+- Intelligent.
+- Artistic.
+- Contemporary.
+- Refined.
+- Professional.
+- Premium but approachable.
+- Simple enough for inexperienced employees to use.
+
+It must not look like a generic school-supplies shop, an old historical museum, or a generic corporate dashboard.
+
+## Official Color Palette
+
+Preserve these exact HEX values throughout the application.
+
+| Color | HEX | Purpose |
+|---|---|---|
+| Literary Burgundy | #572A35 | Primary brand color, navigation, primary actions |
+| Warm Parchment | #F1E4D0 | Main warm neutral and light backgrounds |
+| Burnt Terracotta | #B9674F | Selected accents, alerts, highlights |
+| Aged Copper | #A97C54 | Subtle premium details and decorative elements |
+| Ink Charcoal | #302724 | Main readable text and dark surfaces |
+| Dusty Rose | #C6A39A | Secondary surfaces and supporting UI elements |
+
+### Color Rules
+
+- Literary Burgundy must be the dominant brand color.
+- Warm Parchment should provide warmth and balance.
+- Ink Charcoal must be used for readable text.
+- Burnt Terracotta should be used selectively.
+- Aged Copper should be subtle, never dominant.
+- Dusty Rose can support secondary surfaces.
+
+Never introduce:
+
+- Green-based themes.
+- Dark navy as a primary theme.
+- Bright blue or purple palettes.
+- Neon colors.
+- Dominant gold.
+- Unrelated colors that weaken brand consistency.
+
+Functional statuses such as success, warning, and error must remain distinguishable and accessible, while using restrained shades that harmonize with the brand palette wherever practical.
+
+## Logo and Typography
+
+The official Arabic wordmark is:
+
+**الخوارزمي**
+
+Use it accurately and never distort or recreate it incorrectly.
+
+Prioritize Arabic-first typography with a modern Ruq'ah-inspired character for prominent headings.
+
+Use a highly readable contemporary Arabic sans-serif for:
+
+- Product names.
+- Tables.
+- Prices.
+- Form fields.
+- Buttons.
+- Reports.
+- Navigation.
+- Transaction details.
+
+English typography should complement the Arabic identity.
+
+Do not add a tagline.
+
+---
+
+# PHASE 3 — LIQUID LITERARY GLASS DESIGN SYSTEM
+
+Create an original interface inspired by the sophisticated material design and fluid interactions associated with Apple's Liquid Glass aesthetic, customized specifically for Al-Khwarizmi.
+
+Call the design system:
+
+**Liquid Literary Glass**
+
+Do not copy Apple's exact interface or proprietary assets. Create an original visual language based on the Al-Khwarizmi palette.
+
+## Visual Effects
+
+Use:
+
+- Burgundy-tinted translucent glass panels.
+- Parchment-tinted frosted surfaces.
+- Carefully controlled backdrop blur.
+- Layered transparency.
+- Soft specular highlights.
+- Subtle internal illumination.
+- Refined reflections.
+- Smooth depth and elevation.
+- Delicate borders.
+- Floating navigation elements.
+- Interactive cards.
+- Fluid transitions.
+- Sophisticated modal windows.
+- Elegant hover and focus effects.
+
+## Interaction and Animation
+
+Create polished micro-interactions:
+
+- Smooth page transitions.
+- Subtle button press feedback.
+- Animated navigation states.
+- Soft modal and drawer transitions.
+- Responsive dropdown menus.
+- Elegant loading states.
+- Animated notifications.
+- Smooth table interactions.
+- Search suggestions.
+- Cart item transitions.
+- Checkout progress feedback.
+- Barcode scan confirmation animations.
+- Animated success and error feedback.
+
+Animations should feel responsive and sophisticated, not distracting.
+
+Prioritize performance, readability, and usability.
+
+Use reduced-motion accessibility preferences where supported.
+
+Do not apply heavy transparency to every component. Maintain strong contrast for important information, especially prices, product names, totals, and transaction actions.
+
+## Responsive Design
+
+The complete application must work correctly on:
+
+- Desktop computers.
+- Laptops.
+- Touchscreen POS terminals.
+- Tablets.
+- Mobile phones.
+
+The cashier interface should prioritize desktop and touchscreen POS workflows, while management and customer interfaces must remain responsive.
+
+Support both Arabic RTL and English LTR layouts.
+
+---
+
+# PHASE 4 — COMPLETE USER ACCOUNTS AND PERMISSIONS
+
+Build a secure role-based access control system.
+
+The application must have four main account types.
+
+## 1. OWNER / SUPER ADMIN ACCOUNT
+
+This is the highest-authority account and the primary controller of the entire business.
+
+The owner must have complete access to all authorized business data and system configurations.
+
+Owner capabilities:
+
+- Access the complete dashboard.
+- Create, edit, deactivate, and manage employee accounts.
+- Create and manage supervisors.
+- Define custom roles and granular permissions.
+- Assign employees to branches and registers.
+- View all sales and transactions.
+- View and manage all products.
+- Manage inventory and purchasing.
+- Manage suppliers.
+- Manage customers.
+- View revenue, expenses, costs, and profits.
+- View all financial reports.
+- Manage cash registers and shifts.
+- Approve refunds and exceptional discounts.
+- Set minimum and maximum discount permissions.
+- Configure taxes and fees.
+- Configure payment methods.
+- Configure invoice and receipt layouts.
+- Configure barcode settings.
+- Configure printers and supported hardware.
+- Manage branches and warehouses.
+- View audit logs.
+- View employee activity.
+- Manage security settings.
+- Create and restore backups.
+- Export and import business data.
+- Configure application-wide settings.
+- View system health and synchronization status.
+
+Only the owner or specifically authorized administrators should be able to make sensitive changes.
+
+Protect the initial owner account against accidental deletion or privilege escalation.
+
+## 2. SUPERVISOR ACCOUNT
+
+Supervisors have limited administrative access according to permissions granted by the owner.
+
+Possible capabilities:
+
+- View operational dashboards.
+- Monitor employee activity.
+- View sales and reports.
+- Approve permitted refunds.
+- Approve specified discounts.
+- Manage daily cash operations.
+- Review stock levels.
+- Approve stock adjustments.
+- Manage selected products.
+- Manage selected employees if authorized.
+- Review and approve transactions.
+- Monitor register shifts.
+
+Supervisors must not automatically receive owner-level permissions.
+
+## 3. CASHIER / EMPLOYEE ACCOUNT
+
+Employees should have a simple, fast, easy-to-understand interface.
+
+Typical permissions:
+
+- Log in securely.
+- Open an assigned cashier shift.
+- Scan product barcodes.
+- Search products.
+- Add items to the cart.
+- Change quantities within permitted limits.
+- Apply authorized discounts.
+- Select payment methods.
+- Complete sales.
+- Print receipts.
+- Search permitted transaction history.
+- Process permitted returns.
+- View their assigned shift totals.
+- Close their own shifts.
+- View their own performance information.
+
+Employees must not see confidential business information such as total company profit, owner settings, unrestricted financial reports, or other employees' private information unless specifically authorized.
+
+## 4. CUSTOMER ACCOUNT
+
+Customers should have an optional customer-facing account or portal.
+
+Possible features:
+
+- Customer registration and login.
+- Personal profile.
+- Contact information.
+- Purchase history.
+- Invoice and receipt history.
+- Loyalty points.
+- Rewards and available offers.
+- Account balance, if the owner enables customer credit accounts.
+- Payment history.
+- Outstanding balance.
+- Customer-specific discounts.
+- Saved products or wish list.
+- Customer notifications.
+- Optional digital invoices.
+
+A customer must only be able to access their own information.
+
+## Permission Management
+
+Implement granular permissions rather than relying only on predefined roles.
+
+Examples:
+
+- products.view
+- products.create
+- products.edit
+- products.delete
+- inventory.view
+- inventory.adjust
+- purchases.create
+- purchases.approve
+- sales.create
+- sales.view
+- sales.refund
+- discounts.apply
+- discounts.approve
+- cash.open
+- cash.close
+- reports.view
+- reports.financial
+- employees.manage
+- settings.manage
+- backups.manage
+
+Every sensitive action must be validated by the backend, not just hidden from the interface.
+
+Maintain an audit trail of important operations, including the acting user, timestamp, action, and relevant record.
+
+---
+
+# PHASE 5 — MAIN DASHBOARD
+
+Build a beautiful, informative, interactive management dashboard.
+
+The dashboard should adapt to the user's role.
+
+## Owner Dashboard
+
+Show:
+
+- Today's total sales.
+- Total number of transactions.
+- Gross sales.
+- Net sales.
+- Discounts.
+- Returns and refunds.
+- Cost of goods sold.
+- Gross profit.
+- Operating expenses.
+- Net profit where the required data is available.
+- Current inventory value.
+- Low-stock products.
+- Out-of-stock products.
+- Top-selling products.
+- Best-performing categories.
+- Sales trends.
+- Sales by payment method.
+- Employee performance.
+- Active cashier sessions.
+- Recent transactions.
+- Outstanding customer balances.
+- Supplier balances, if tracked.
+
+Provide date filters:
+
+- Today.
+- Yesterday.
+- This week.
+- This month.
+- This year.
+- Custom date range.
+
+Charts should be interactive and easy to understand.
+
+## Supervisor Dashboard
+
+Show operational information relevant to assigned permissions.
+
+## Employee Dashboard
+
+Show:
+
+- Current shift.
+- Personal sales total.
+- Transaction count.
+- Current shift status.
+- Quick access to the cashier.
+
+---
+
+# PHASE 6 — PROFESSIONAL CASHIER / POS TERMINAL
+
+This is one of the most important parts of the entire system.
+
+The checkout screen must be extremely fast, simple, and efficient.
+
+Design it specifically for a busy stationery shop where many customers may be waiting.
+
+## POS Layout
+
+Create a clean, organized checkout screen with:
+
+- Prominent barcode input.
+- Product search.
+- Product categories.
+- Product results.
+- Shopping cart.
+- Quantity controls.
+- Price and discount information.
+- Subtotal.
+- Tax, when applicable.
+- Final amount.
+- Payment method selection.
+- Customer selection.
+- Complete sale button.
+- Hold sale button.
+- Retrieve held sale button.
+- Cancel sale button.
+
+Keep the most important actions visible and accessible.
+
+## Barcode Scanner Integration
+
+The POS must support physical barcode scanners.
+
+This is a mandatory feature.
+
+Support standard USB and Bluetooth HID barcode scanners that operate as keyboard input devices, commonly called keyboard-wedge scanners.
+
+Create a dedicated, clearly identifiable barcode scanner input field.
+
+### Barcode Scanner Requirements
+
+- A dedicated barcode input field must exist in the cashier interface.
+- The scanner must be usable without complicated configuration.
+- Support scanners that automatically send Enter or another configured suffix after scanning.
+- Maintain scanner input readiness during normal checkout.
+- Avoid requiring the employee to click the barcode field after every successful scan.
+- Detect complete barcode input efficiently.
+- Search the product database using the scanned barcode.
+- Add matching products to the cart automatically.
+- Increase product quantity when the same barcode is scanned again, according to the configured checkout behavior.
+- Show a clear confirmation animation or sound after a successful scan.
+- Show an understandable error if the barcode does not exist.
+- Prevent scanner input from accidentally entering ordinary search fields or unrelated form fields.
+- Allow the owner to configure scanner behavior.
+- Allow the owner to test the scanner.
+- Allow barcode prefixes, suffixes, and timing behavior to be configured where technically supported.
+- Preserve normal keyboard accessibility.
+
+### Scanner Configuration Screen
+
+Create a settings section called:
+
+**Barcode Scanner Settings**
+
+Include:
+
+- Scanner enabled / disabled.
+- Input mode.
+- Automatic Enter suffix support.
+- Configurable suffix handling.
+- Scan detection timeout.
+- Test scanner field.
+- Test scan result.
+- Last scanned barcode.
+- Product lookup result.
+- Scanner troubleshooting guide.
+
+Clearly explain that most USB and Bluetooth HID scanners work as keyboard devices and do not require a special proprietary SDK.
+
+Do not claim that every scanner or every connection method is supported without testing.
+
+If a particular device requires a driver, serial API, vendor SDK, or browser permission, explain that requirement.
+
+## Barcode Management
+
+Each product should support:
+
+- Unique SKU.
+- Barcode.
+- Product name.
+- Category.
+- Brand.
+- Description.
+- Purchase price.
+- Selling price.
+- Wholesale price, when applicable.
+- Stock quantity.
+- Minimum stock level.
+- Unit of measurement.
+- Supplier.
+- Product image.
+- Tax configuration.
+- Product status.
+
+Allow the owner to:
+
+- Add barcodes manually.
+- Edit barcodes.
+- Assign multiple barcodes to one product or product variant when required.
+- Generate internal barcodes.
+- Print barcode labels.
+- Search products by barcode or SKU.
+- Import barcode data in bulk.
+- Detect duplicate barcodes and warn before saving.
+
+## Product Not Found
+
+When an unknown barcode is scanned:
+
+Show a clear prompt with two possible actions:
+
+1. Search existing products.
+2. Create a new product, if the employee has permission.
+
+Do not silently create products or assign an unknown barcode.
+
+## Cart Functionality
+
+Support:
+
+- Add and remove products.
+- Change quantities.
+- Product-level discounts.
+- Whole-cart discounts.
+- Authorized manual price adjustments.
+- Configurable tax calculations.
+- Hold and resume sales.
+- Clear cart with confirmation.
+- Attach a customer.
+- Add internal transaction notes.
+- Partial payment where supported.
+- Multiple payment methods in one transaction, if enabled.
+
+## Checkout and Payment
+
+Support configurable payment methods, including:
+
+- Cash.
+- Bank card.
+- Mobile wallet.
+- Instapay or manual transfer recording, where applicable.
+- Other custom payment methods.
+
+Do not claim to process electronic payments directly unless a real payment gateway has been integrated and configured.
+
+Support cash received and change due.
+
+The system must calculate totals reliably and prevent duplicate transaction submission.
+
+## Sale Completion
+
+After a successful sale:
+
+- Save the transaction.
+- Update inventory.
+- Record the payment.
+- Record the employee and register.
+- Generate a unique invoice number.
+- Generate a receipt.
+- Provide print options.
+- Offer an option to send or export a digital receipt, when integrations are available.
+- Clear the completed cart.
+- Prepare the checkout screen for the next customer.
+
+Stock deduction and financial transaction recording must be consistent and safe against partial failures.
+
+---
+
+# PHASE 7 — PRODUCT MANAGEMENT
+
+Build a comprehensive product management module.
+
+Products must be easy to create, edit, search, categorize, import, and organize.
+
+## Product Categories
+
+Provide customizable categories such as:
+
+- Pens.
+- Pencils.
+- Notebooks.
+- Copy paper.
+- Printing supplies.
+- Office supplies.
+- School supplies.
+- Art materials.
+- Drawing tools.
+- Books.
+- Educational products.
+- Gift items.
+- Creative products.
+- Other custom categories.
+
+The owner must be able to create any category or subcategory.
+
+## Product Fields
+
+Support:
+
+- Product name in Arabic.
+- Product name in English.
+- SKU.
+- Barcode.
+- Secondary barcodes.
+- Category.
+- Subcategory.
+- Brand.
+- Description.
+- Image.
+- Supplier.
+- Purchase cost.
+- Selling price.
+- Wholesale price.
+- Retail price.
+- Unit.
+- Tax configuration.
+- Current stock.
+- Minimum stock.
+- Maximum stock.
+- Shelf or location.
+- Expiration date, where relevant.
+- Variant information.
+- Product status.
+
+Support product variants such as size, color, material, and other attributes.
+
+Support products sold by:
+
+- Piece.
+- Pack.
+- Box.
+- Set.
+- Ream.
+- Kilogram, where relevant.
+- Other configurable units.
+
+Where unit conversions are needed, define explicit conversion rules and prevent incorrect stock calculations.
+
+## Product Operations
+
+Provide:
+
+- Create.
+- Edit.
+- Archive.
+- Activate / deactivate.
+- Duplicate.
+- Bulk edit.
+- Bulk price update.
+- Bulk stock adjustment.
+- Import from CSV or Excel.
+- Export to CSV or Excel.
+- Product images.
+- Advanced search and filters.
+- Stock movement history.
+- Price change history.
+- Product activity history.
+
+Use soft deletion or archival for products already involved in transactions so historical records remain accurate.
+
+---
+
+# PHASE 8 — INVENTORY AND WAREHOUSE MANAGEMENT
+
+Build a complete inventory management module.
+
+Features:
+
+- Current stock levels.
+- Stock movement history.
+- Stock receiving.
+- Stock adjustments.
+- Inventory counting.
+- Damage and loss recording.
+- Returns to inventory.
+- Reorder alerts.
+- Low-stock notifications.
+- Out-of-stock notifications.
+- Inventory valuation.
+- Stock transfer between warehouses.
+- Stock transfer between branches.
+- Product expiration tracking when relevant.
+- Stock reservation for pending or held sales, if enabled.
+
+Every stock change must generate an identifiable inventory movement record.
+
+Never change stock quantities without recording the reason, acting user, timestamp, and source transaction.
+
+Support a configurable stock policy:
+
+- Prevent sales when stock is insufficient.
+- Permit negative stock only with owner authorization.
+- Allow backorders only if explicitly configured.
+
+Provide a stock adjustment approval workflow for sensitive operations.
+
+---
+
+# PHASE 9 — SUPPLIERS AND PURCHASING
+
+Create a complete supplier management and purchasing module.
+
+## Supplier Management
+
+Store:
+
+- Supplier name.
+- Contact person.
+- Phone.
+- Email.
+- Address.
+- Tax or business identification information, where appropriate.
+- Payment terms.
+- Supplier balance.
+- Notes.
+- Purchase history.
+
+## Purchase Orders
+
+Support:
+
+- Create purchase order.
+- Select supplier.
+- Add products.
+- Set quantities.
+- Record purchase costs.
+- Apply discounts.
+- Add applicable taxes.
+- Save as draft.
+- Submit for approval.
+- Mark as received.
+- Record partial deliveries.
+- Record outstanding quantities.
+- Cancel with proper permissions.
+
+## Purchase Receiving
+
+When a purchase is received:
+
+- Update inventory correctly.
+- Record the actual received quantities.
+- Record unit costs.
+- Update product cost history.
+- Record supplier payable balances when applicable.
+- Save the receiving transaction.
+
+Support supplier returns, supplier payments, and supplier account statements.
+
+---
+
+# PHASE 10 — CUSTOMER MANAGEMENT AND CRM
+
+Build a customer management module.
+
+Customer information may include:
+
+- Full name.
+- Phone number.
+- Email.
+- Address.
+- Customer code.
+- Customer group.
+- Purchase history.
+- Total purchases.
+- Loyalty points.
+- Customer-specific discounts.
+- Notes.
+- Account balance, when enabled.
+- Credit limit, when enabled.
+
+Features:
+
+- Add and edit customers.
+- Search customers by name or phone.
+- Customer purchase history.
+- Customer statements.
+- Customer payments.
+- Outstanding balances.
+- Customer credit management.
+- Loyalty and rewards.
+- Customer groups.
+- Customer-specific pricing.
+- Export customer data subject to permissions.
+
+Do not expose customer data to unauthorized employees or other customers.
+
+---
+
+# PHASE 11 — RETURNS, REFUNDS AND EXCHANGES
+
+Create a reliable returns and exchanges workflow.
+
+Support:
+
+- Full returns.
+- Partial returns.
+- Product exchanges.
+- Refunds.
+- Store credit, if enabled.
+- Returns with original receipt.
+- Return reason.
+- Return condition.
+- Restocking decisions.
+- Return approval.
+- Cash or other supported refund methods.
+
+The application must identify the original sale whenever possible.
+
+Enforce appropriate permissions and approval rules.
+
+Never automatically restore inventory for damaged or non-resellable products.
+
+Maintain a clear connection between the original sale, return, refund, and resulting inventory movement.
+
+---
+
+# PHASE 12 — CASH REGISTER AND SHIFT MANAGEMENT
+
+Create a professional cash register management module.
+
+## Opening a Shift
+
+Employees should be able to:
+
+- Select an assigned register.
+- Enter opening cash.
+- Confirm the opening balance.
+- Start their shift.
+
+## During a Shift
+
+Record:
+
+- Cash sales.
+- Card sales.
+- Wallet sales.
+- Other payment methods.
+- Cash received.
+- Cash refunds.
+- Cash expenses.
+- Cash deposits.
+- Cash withdrawals.
+- Cash corrections with authorization.
+
+## Closing a Shift
+
+At shift closing, generate a report containing:
+
+- Opening cash.
+- Total sales by payment type.
+- Cash received.
+- Refunds.
+- Expenses.
+- Withdrawals.
+- Expected cash balance.
+- Actual counted cash.
+- Cash difference.
+- Employee information.
+- Shift start and end times.
+
+Require a reason for discrepancies.
+
+Do not permit unauthorized editing of closed shift records.
+
+Support owner and supervisor review.
+
+---
+
+# PHASE 13 — EXPENSE MANAGEMENT
+
+Create an expense management module.
+
+Allow authorized users to record:
+
+- Rent.
+- Electricity.
+- Internet.
+- Transportation.
+- Supplies.
+- Maintenance.
+- Salaries.
+- Other operating expenses.
+
+Each expense should include:
+
+- Category.
+- Amount.
+- Date.
+- Payment method.
+- Description.
+- Attachment or invoice image where supported.
+- Employee who recorded it.
+- Approval status.
+
+Provide expense reports and integrate expenses into financial reporting.
+
+Do not confuse cash register cash movement with actual business expense accounting. Record and reconcile them correctly.
+
+---
+
+# PHASE 14 — FINANCIAL REPORTS AND BUSINESS ANALYTICS
+
+Build a comprehensive reporting center.
+
+Reports should include:
+
+## Sales Reports
+
+- Daily sales.
+- Weekly sales.
+- Monthly sales.
+- Annual sales.
+- Custom date ranges.
+- Sales by employee.
+- Sales by register.
+- Sales by product.
+- Sales by category.
+- Sales by payment method.
+- Sales by branch.
+
+## Inventory Reports
+
+- Current inventory.
+- Low-stock products.
+- Out-of-stock products.
+- Stock movement.
+- Stock valuation.
+- Inventory adjustments.
+- Damaged products.
+- Fast-moving items.
+- Slow-moving items.
+- Inventory differences.
+
+## Financial Reports
+
+- Gross sales.
+- Net sales.
+- Discounts.
+- Refunds.
+- Cost of goods sold.
+- Gross profit.
+- Operating expenses.
+- Net profit, when all required data is available.
+- Customer receivables.
+- Supplier payables.
+- Cash movement.
+- Register reconciliation.
+
+## Employee Reports
+
+- Sales by employee.
+- Number of transactions.
+- Average transaction value.
+- Discounts applied.
+- Returns processed.
+- Shift performance.
+
+Reports must support:
+
+- Search.
+- Filters.
+- Sorting.
+- Printable format.
+- CSV export.
+- Excel-compatible export.
+- PDF export where supported.
+
+Use accurate financial formulas and clearly define how each metric is calculated.
+
+Never calculate profit from revenue alone. Use recorded product costs and expenses, and clearly identify incomplete financial data.
+
+---
+
+# PHASE 15 — RECEIPTS, INVOICES AND PRINTING
+
+Create customizable receipts and invoices.
+
+Support:
+
+- 58mm thermal receipt printers.
+- 80mm thermal receipt printers.
+- A4 invoice printing.
+- Standard browser printing.
+- PDF generation where supported.
+
+Receipt information may include:
+
+- Al-Khwarizmi logo.
+- الخوارزمي.
+- Branch details.
+- Contact details.
+- Invoice number.
+- Date and time.
+- Cashier name.
+- Product names.
+- Quantities.
+- Unit prices.
+- Discounts.
+- Tax details when applicable.
+- Total.
+- Payment method.
+- Amount received.
+- Change due.
+- Return policy.
+- Optional QR code.
+
+Make receipt layouts customizable.
+
+Do not invent a legal tax invoice format. Make tax information configurable and clearly distinguish ordinary receipts from legally compliant tax invoices.
+
+Allow the owner to select default receipt sizes and configure available printers.
+
+---
+
+# PHASE 16 — SETTINGS AND HARDWARE MANAGEMENT
+
+Create a central settings area.
+
+Include:
+
+## Business Settings
+
+- Business information.
+- Logo.
+- Branches.
+- Warehouses.
+- Currency.
+- Language.
+- Time zone.
+- Date format.
+- Number format.
+- Tax settings.
+- Receipt preferences.
+
+Use EGP and the Africa/Cairo time zone by default, while keeping both configurable.
+
+Never hardcode a tax rate. Make tax rules configurable and subject to the business's verified legal requirements.
+
+## Hardware Settings
+
+- Barcode scanner configuration.
+- Receipt printer configuration.
+- Label printer configuration.
+- Cash drawer configuration where supported.
+- Scanner testing.
+- Printer testing.
+- Hardware troubleshooting.
+
+Hardware capabilities must be tested against the actual browser, operating system, and device.
+
+Be transparent about WebUSB, Web Serial, Bluetooth, browser-printing, and permission limitations.
+
+Do not create fake hardware integration buttons that do nothing.
+
+## Application Settings
+
+- User management.
+- Role management.
+- Permission management.
+- Notification settings.
+- Data backup.
+- Data export.
+- Audit logs.
+- Security settings.
+- Appearance settings.
+- Language settings.
+- Synchronization settings.
+- System status.
+
+---
+
+# PHASE 17 — NOTIFICATIONS AND ALERTS
+
+Create an intelligent notification center.
+
+Notify authorized users about:
+
+- Low inventory.
+- Out-of-stock products.
+- Unusual stock adjustments.
+- Pending purchases.
+- Supplier payment reminders.
+- Customer outstanding balances.
+- Cash register discrepancies.
+- Refund approval requests.
+- Large discounts requiring approval.
+- Failed synchronization.
+- Backup failures.
+- Important system events.
+
+Notifications must be role-aware and configurable.
+
+Use restrained notification animations and clear visual priorities.
+
+---
+
+# PHASE 18 — OFFLINE MODE AND DATA SYNCHRONIZATION
+
+A retail cashier cannot depend entirely on uninterrupted internet access.
+
+Investigate and implement an offline-capable architecture where technically feasible.
+
+The POS should ideally be able to:
+
+- Load previously synchronized products.
+- Scan available products.
+- Build carts.
+- Record permitted offline sales.
+- Store transactions locally.
+- Queue unsynchronized operations.
+- Synchronize when internet access returns.
+- Show clear synchronization status.
+
+Use reliable local storage such as IndexedDB where appropriate.
+
+Implement:
+
+- A synchronization queue.
+- Unique transaction identifiers.
+- Duplicate submission protection.
+- Retry handling.
+- Conflict detection.
+- Safe recovery after interrupted synchronization.
+- Clear identification of locally stored versus server-confirmed transactions.
+
+Do not promise real-time global inventory consistency while devices are disconnected.
+
+Do not silently overwrite conflicting changes.
+
+Define precisely which operations are permitted offline and which require an online authorization.
+
+---
+
+# PHASE 19 — DATABASE AND TECHNICAL ARCHITECTURE
+
+Build the system with a maintainable, scalable architecture.
+
+Prefer the following Google-compatible architecture when supported and suitable:
+
+- Frontend: React with TypeScript.
+- Styling: a structured design system with reusable components.
+- Backend: secure server-side APIs or cloud functions.
+- Authentication: Firebase Authentication.
+- Database: Cloud Firestore or another appropriately justified transactional database.
+- Server-side business logic: Cloud Functions or an equivalent trusted backend.
+- File storage: Firebase Storage or an equivalent secure file service.
+- Hosting: an appropriate supported Google hosting solution.
+
+You may recommend a better architecture if the business requirements justify it, but explain the trade-offs.
+
+## Important Technical Requirements
+
+- Separate frontend and backend responsibilities.
+- Use typed data models.
+- Validate all critical data on the server.
+- Implement secure access control.
+- Use database transactions or equivalent atomic operations for critical sales and inventory workflows.
+- Prevent duplicate invoice and transaction creation.
+- Maintain reliable unique identifiers.
+- Use pagination for large datasets.
+- Use proper indexes and efficient queries.
+- Preserve transaction history.
+- Use soft deletion where historical references must remain intact.
+- Log critical operations.
+- Handle errors clearly.
+- Implement loading and empty states.
+- Avoid unnecessary database reads.
+- Protect sensitive configuration and API credentials.
+- Never expose private API keys in frontend code.
+- Apply least-privilege security rules.
+
+## Suggested Data Models
+
+Design and document the relationships among:
+
+- Businesses
+- Branches
+- Warehouses
+- Registers
+- Users
+- Roles
+- Permissions
+- Customers
+- Suppliers
+- Products
+- Categories
+- Product variants
+- Barcodes
+- Inventory balances
+- Inventory movements
+- Purchase orders
+- Purchase receipts
+- Sales
+- Sale items
+- Payments
+- Refunds
+- Returns
+- Cash shifts
+- Cash movements
+- Expenses
+- Discounts
+- Loyalty transactions
+- Notifications
+- Audit logs
+- Application settings
+- Synchronization records
+
+Make sure the data model supports multiple branches and future expansion without requiring a complete rebuild.
+
+---
+
+# PHASE 20 — SECURITY, RELIABILITY AND BACKUPS
+
+Security is a core requirement.
+
+Implement:
+
+- Secure authentication.
+- Password reset.
+- Role-based access control.
+- Permission verification on the backend.
+- Protected management routes.
+- Session management.
+- Secure logout.
+- Audit logs.
+- Rate limiting where appropriate.
+- Server-side validation.
+- Protection against unauthorized data access.
+- Secure file upload validation.
+- Backup and recovery strategy.
+
+Never store raw payment card details.
+
+Never rely on frontend-only permission checks.
+
+All sensitive business operations must be verified by trusted server-side logic.
+
+## Backup System
+
+The owner should be able to:
+
+- Create backups.
+- Download permitted backups.
+- View backup history.
+- See backup status.
+- Restore from an authorized backup.
+
+Restoration must include validation, confirmation, and safeguards against accidental data loss.
+
+Clearly distinguish automatic backup functionality from a manual export.
+
+---
+
+# PHASE 21 — ADVANCED FEATURES AND FUTURE EXPANSION
+
+Design the architecture so the following capabilities can be added without rebuilding the entire system:
+
+- Multi-branch operations.
+- Centralized inventory management.
+- Inter-branch stock transfers.
+- Advanced customer loyalty.
+- Gift cards.
+- Promotions.
+- Wholesale and retail pricing.
+- Product bundles and kits.
+- Supplier ordering automation.
+- Book ISBN search and catalog support.
+- Educational season sales analysis.
+- Purchase planning.
+- Forecasting.
+- Advanced analytics.
+- Customer mobile app.
+- Online store integration.
+- E-commerce order management.
+- WhatsApp notifications, where approved integrations are available.
+- QR-based product lookup.
+- AI-assisted product categorization.
+- AI-assisted sales and inventory insights.
+
+AI features must use actual stored business data, respect user permissions, and avoid inventing figures or making unauthorized changes.
+
+---
+
+# PHASE 22 — USABILITY AND ACCESSIBILITY
+
+The system must be easy to operate for employees with limited technical experience.
+
+Apply these principles:
+
+- Clear Arabic labels.
+- Large, readable prices.
+- Large touch-friendly buttons.
+- Obvious primary actions.
+- Minimal unnecessary steps.
+- Consistent navigation.
+- Search-first workflows.
+- Helpful validation messages.
+- Clear error recovery.
+- Predictable keyboard navigation.
+- Accessible color contrast.
+- Proper RTL layout.
+- Responsive tables.
+- Helpful empty states.
+- Confirmation for destructive actions.
+- Undo or recovery options where practical.
+
+Create keyboard shortcuts for common checkout actions where safe.
+
+Examples:
+
+- Focus barcode input.
+- Open product search.
+- Hold sale.
+- Complete sale.
+- Open customer selection.
+
+Show shortcuts in the interface and make them configurable where appropriate.
+
+The cashier should be able to complete common sales quickly without navigating through multiple unnecessary screens.
+
+---
+
+# PHASE 23 — TESTING AND QUALITY ASSURANCE
+
+Do not deliver a static visual prototype pretending to be a complete POS system.
+
+Build working functionality with real persistence and properly connected workflows.
+
+Test the following end-to-end scenarios:
+
+1. Owner creates a new employee.
+2. Owner assigns permissions.
+3. Employee logs in.
+4. Employee opens a cashier shift.
+5. Employee scans a registered barcode.
+6. Product is automatically added to the cart.
+7. Scanning the same barcode again updates quantity correctly.
+8. Unknown barcode is handled correctly.
+9. Employee completes a cash sale.
+10. The transaction is saved.
+11. Inventory is reduced correctly.
+12. A receipt is generated.
+13. A transaction cannot be accidentally duplicated.
+14. A customer is attached to a sale.
+15. A partial return is processed correctly.
+16. Inventory is restored only when appropriate.
+17. A purchase is received and inventory increases correctly.
+18. An unauthorized employee is prevented from accessing restricted reports.
+19. Supervisor approval workflows work.
+20. A cashier shift closes with a correct reconciliation.
+21. Reports reflect the recorded transactions.
+22. Offline transactions synchronize without duplication.
+23. Failed operations display actionable errors.
+24. Backup and restore procedures are verified.
+
+Also test:
+
+- Desktop layout.
+- Touchscreen layout.
+- Tablet layout.
+- Mobile responsiveness.
+- Arabic RTL.
+- English LTR.
+- Slow network.
+- Interrupted network.
+- Large product catalogs.
+- Empty database.
+- Duplicate barcodes.
+- Concurrent checkout attempts.
+
+Include realistic sample data for demonstration, but make it clearly identifiable as demo data.
+
+Never present fictional sales or transactions as real business records.
+
+---
+
+# PHASE 24 — DEVELOPMENT AND DELIVERY STRATEGY
+
+Build the project in clear stages.
+
+## Stage 1 — Research and Planning
+
+Deliver:
+
+- Competitor research.
+- Feature comparison.
+- Product requirements document.
+- User roles and permission matrix.
+- System architecture.
+- Database schema.
+- Development roadmap.
+
+## Stage 2 — Brand and Design System
+
+Deliver:
+
+- Al-Khwarizmi design system.
+- Color tokens.
+- Typography system.
+- Liquid Literary Glass components.
+- Responsive navigation.
+- Arabic RTL layouts.
+- English LTR layouts.
+- Reusable interactive components.
+
+## Stage 3 — Core Business System
+
+Build:
+
+- Authentication.
+- User management.
+- Permissions.
+- Dashboard.
+- Product management.
+- Categories.
+- Barcode management.
+- Inventory.
+- Suppliers.
+- Purchasing.
+
+## Stage 4 — POS and Financial Operations
+
+Build:
+
+- Cashier screen.
+- Barcode scanner support.
+- Cart.
+- Checkout.
+- Payments.
+- Receipts.
+- Returns and exchanges.
+- Cash registers.
+- Shift management.
+- Expenses.
+
+## Stage 5 — Customers and Reports
+
+Build:
+
+- Customer accounts.
+- Customer portal.
+- Customer balances.
+- Loyalty.
+- Financial reports.
+- Inventory reports.
+- Employee reports.
+
+## Stage 6 — Advanced Capabilities
+
+Build:
+
+- Offline mode.
+- Synchronization.
+- Multi-branch support.
+- Notifications.
+- Backups.
+- Advanced analytics.
+
+## Stage 7 — Testing and Finalization
+
+Complete security checks, integration tests, workflow tests, responsiveness checks, and performance optimization.
+
+Document what is complete, what needs real credentials, and what requires physical hardware testing.
+
+---
+
+# FINAL PRODUCT REQUIREMENTS
+
+The final application must be called:
+
+**AL-KHWARIZMI POS — نظام الخوارزمي لإدارة المكتبة والكاشير**
+
+Its personality must be unmistakably Al-Khwarizmi.
+
+The interface should combine the elegance of a modern literary brand with the efficiency of a professional retail management platform.
+
+The system must prioritize:
+
+1. Speed at checkout.
+2. Reliable barcode scanning.
+3. Accurate inventory.
+4. Financial accuracy.
+5. Secure employee permissions.
+6. Owner control.
+7. Simplicity for everyday employees.
+8. Beautiful and consistent visual design.
+9. Reliable data storage.
+10. Future scalability.
+
+## Critical Instructions
+
+- Do not skip competitor research when research tools are available.
+- Do not invent research findings.
+- Do not produce a generic POS template.
+- Do not use unrelated colors.
+- Do not distort the Arabic logo.
+- Do not add a tagline.
+- Do not create decorative buttons that do nothing.
+- Do not simulate completed backend integrations.
+- Do not claim hardware compatibility without verification.
+- Do not expose sensitive business information to unauthorized roles.
+- Do not sacrifice checkout speed for visual effects.
+- Do not sacrifice financial accuracy for convenience.
+- Do not treat a frontend prototype as a completed production system.
+
+**Your goal is to create a complete, production-oriented retail POS platform with the capabilities of established competitors, the usability of a modern premium application, and an original Al-Khwarizmi identity.**
+
+Start with the research and architecture deliverables, then implement the application in stages. Keep the project functional at every stage, document assumptions, and clearly identify any external service, credential, or physical hardware needed for full production deployment.

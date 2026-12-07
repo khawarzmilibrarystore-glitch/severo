@@ -1,0 +1,215 @@
+@import "tailwindcss";
+
+:root {
+  --brand-primary: #572A35;
+  --brand-primary-deep: #3E1C24;
+  --brand-surface: #F1E4D0;
+  --brand-surface-light: #FAF4EA;
+  --brand-accent: #B9674F;
+  --brand-secondary: #A97C54;
+  --brand-ink: #302724;
+  --brand-muted: #C6A39A;
+  --brand-on-primary: #F1E4D0;
+  --brand-on-sidebar: #F1E4D0;
+  --brand-on-accent: #FFFFFF;
+  --brand-primary-rgb: 87, 42, 53;
+  --brand-accent-rgb: 185, 103, 79;
+  --brand-surface-rgb: 241, 228, 208;
+  --brand-card-rgb: 250, 244, 234;
+  --brand-sidebar-rgb: 62, 28, 36;
+  --brand-ink-rgb: 48, 39, 36;
+  --ak-burgundy: var(--brand-primary);
+  --ak-burgundy-deep: var(--brand-primary-deep);
+  --ak-parchment: var(--brand-surface);
+  --ak-parchment-light: var(--brand-surface-light);
+  --ak-terracotta: var(--brand-accent);
+  --ak-copper: var(--brand-secondary);
+  --ak-ink: var(--brand-ink);
+  --ak-rose: var(--brand-muted);
+}
+
+@theme inline {
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-deep: var(--brand-primary-deep);
+  --color-brand-surface: var(--brand-surface);
+  --color-brand-surface-light: var(--brand-surface-light);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-muted: var(--brand-muted);
+  --color-brand-on-primary: var(--brand-on-primary);
+  --color-brand-on-sidebar: var(--brand-on-sidebar);
+  --color-brand-on-accent: var(--brand-on-accent);
+}
+
+@layer base {
+  html, body {
+    background-color: var(--brand-surface);
+    color: var(--brand-ink);
+    font-family: 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    transition: background-color 220ms ease, color 180ms ease;
+  }
+
+  h1, h2, h3, .font-literary {
+    text-wrap: balance;
+  }
+}
+
+.font-wordmark {
+  font-family: 'Plus Jakarta Sans', 'Aref Ruqaa', 'IBM Plex Sans Arabic', sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: 'IBM Plex Mono', 'IBM Plex Sans Arabic', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dynamic Multi-Brand Glass Surfaces */
+.glass-parchment {
+  background: linear-gradient(145deg, rgba(var(--brand-card-rgb), 0.92), rgba(var(--brand-surface-rgb), 0.82));
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid rgba(var(--brand-ink-rgb), 0.14);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.7),
+    0 8px 28px -10px rgba(var(--brand-ink-rgb), 0.12);
+}
+
+.glass-burgundy {
+  background: linear-gradient(155deg, rgba(var(--brand-primary-rgb), 0.95), rgba(var(--brand-sidebar-rgb), 0.97));
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 14px 36px -12px rgba(var(--brand-ink-rgb), 0.35);
+}
+
+.glass-surface-subtle {
+  background: rgba(var(--brand-card-rgb), 0.78);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(var(--brand-ink-rgb), 0.1);
+}
+
+/* Restrained ambient backdrop glow adapted to the active client brand palette */
+.ak-ambient-canvas {
+  background-color: var(--brand-surface);
+  background-image:
+    radial-gradient(at 15% 10%, rgba(var(--brand-accent-rgb), 0.18) 0px, transparent 50%),
+    radial-gradient(at 88% 18%, rgba(var(--brand-primary-rgb), 0.12) 0px, transparent 48%),
+    radial-gradient(at 50% 92%, rgba(var(--brand-sidebar-rgb), 0.08) 0px, transparent 55%);
+}
+
+/* Smooth scan confirmation highlight */
+@keyframes scanFlash {
+  0% { box-shadow: 0 0 0 0 rgba(var(--brand-accent-rgb), 0.55); }
+  100% { box-shadow: 0 0 0 12px rgba(var(--brand-accent-rgb), 0); }
+}
+
+.animate-scan-flash {
+  animation: scanFlash 320ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print formatting for thermal 58mm, 80mm, and A4 receipts */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  #printable-receipt, #printable-receipt * {
+    visibility: visible !important;
+  }
+  #printable-receipt {
+    position: absolute !important;
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 4mm !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+}
+
+/* Official Google Sign-In Button Styling */
+.gsi-material-button {
+  -moz-user-select: none;
+  -webkit-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  background-color: #ffffff;
+  background-image: none;
+  border: 1px solid #747775;
+  border-radius: 20px;
+  box-sizing: border-box;
+  color: #1f1f1f;
+  cursor: pointer;
+  font-family: 'Plus Jakarta Sans', 'IBM Plex Sans Arabic', arial, sans-serif;
+  font-size: 14px;
+  height: 40px;
+  letter-spacing: 0.25px;
+  outline: none;
+  overflow: hidden;
+  padding: 0 14px;
+  position: relative;
+  text-align: center;
+  transition: background-color 0.218s, border-color 0.218s, box-shadow 0.218s;
+  vertical-align: middle;
+  white-space: nowrap;
+  width: auto;
+  max-width: 400px;
+  min-width: min-content;
+  display: inline-flex;
+  align-items: center;
+}
+
+.gsi-material-button:hover:not(:disabled) {
+  box-shadow: 0 1px 2px 0 rgba(60, 64, 67, 0.3), 0 1px 3px 1px rgba(60, 64, 67, 0.15);
+}
+
+.gsi-material-button:disabled {
+  cursor: default;
+  background-color: #ffffff61;
+  border-color: #1f1f1f1f;
+}
+
+.gsi-material-button .gsi-material-button-content-wrapper {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  height: 100%;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  gap: 10px;
+}
+
+.gsi-material-button .gsi-material-button-icon {
+  height: 20px;
+  width: 20px;
+  min-width: 20px;
+}
+
+.gsi-material-button .gsi-material-button-contents {
+  font-weight: 500;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
